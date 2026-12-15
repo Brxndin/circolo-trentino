@@ -12,4 +12,8 @@ As atividades podem ser divididas em 3 itens:
 
 - Mudança e adequação do layout com o estilo (cores e imagens) do Circolo Trentino.
 - Criação dos registros e páginas que serão adicionados no site.
-- Envio das informações dos registros para a API do Sistema Nacional de Museus. Nesse item, é realizado um mapeamento dos dados para o envio.
+- **A ser feito:** Envio das informações dos registros para a API do Sistema Nacional de Museus. Nesse item, é realizado um mapeamento dos dados para o envio.
+
+## Observações
+
+- O arquivo do Caddy aqui serve, principalmente, para manter a configuração centralizada no repositório. Num cenário real, ele fica em outra pasta do servidor, e não junto dos arquivos comuns.
